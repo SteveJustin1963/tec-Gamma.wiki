@@ -2,7 +2,6 @@ Welcome to the tec-Gamma wiki!
 
 
 - https://physicsopenlab.org/2016/01/26/diy-gamma-spectrometry/
-
 The DIY gamma spectrometry article on PhysicsOpenLab explains how to build a gamma-ray spectroscopy system using a scintillation detector (such as NaI(Tl) crystals), photomultiplier tubes, and a multichannel analyzer. It covers key components, signal processing using the Theremino MCA software, and shows examples of gamma spectra from natural isotopes like Potassium-40 and Lutetium-176. The article also describes how to assemble a pulse shaping circuit for efficient data capture.
 
 
