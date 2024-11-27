@@ -1,4 +1,7 @@
 - https://www.novaelements.com/radium/?srsltid=AfmBOoruLrl4O_nTETjBheP00YdHUn_b88gpHBFfkZ7F2wngB052ZPnS
+- https://www.gammaspectacular.com/blue/gamma-spectroscopy/gamma-spectrometers/gs-pro-v5?tracking=66d24858ad0e4&gad_source=1&gclid=Cj0KCQiAgJa6BhCOARIsAMiL7V9_Z74Qa0GP56WZKuyD0rlwNGv1I_11Ssc3n-VGoqRoz1cjhrg8j3UaAvGsEALw_wcB
+
+
 
 
 
