@@ -13,7 +13,7 @@ Here’s an outline for running a DIY gamma-ray spectrometry experiment using ha
 - https://hackaday.com/2017/06/28/arduino-does-hard-science/
 
 reddit: DIY Scintillator Question. I’m thinking of building myself a scintillation to detect gamma sources. I know that I need a crystal and a photomultiplyer + a meter for it to work. My question is what is the safest crystal to use? I know that Csl(TI) is the worst, and LYSO and GBO crystals, along with Nal(TI), although more “brittle”, are my top contenders. What are you experiences and knowledge on them? 
-Plastic scintillators are easiest. They are not fragile, not hydrophobic, can be encased in nothing more than tape. This^ there’s some really good cost effective stuff from TheRadLab on eBay. Just look for “plastic scintillators” on eBay
+Plastic scintillators are easiest. They are not fragile, not hydrophobic, can be encased in nothing more than tape. This^ there’s some really good cost effective stuff from TheRadLab on eBay. Just look for “plastic scintillators” on eBay ( https://www.ebay.com/str/theradlab ). 
 
 
 
