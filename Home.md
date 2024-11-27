@@ -1,4 +1,8 @@
-Welcome to the tec-Gamma wiki!
+- https://www.novaelements.com/radium/?srsltid=AfmBOoruLrl4O_nTETjBheP00YdHUn_b88gpHBFfkZ7F2wngB052ZPnS
+
+
+
+
 
 
 - https://physicsopenlab.org/2016/01/26/diy-gamma-spectrometry/
